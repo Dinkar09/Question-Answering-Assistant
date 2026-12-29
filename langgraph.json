@@ -1,0 +1,7 @@
+{
+  "dependencies": ["."],
+  "graphs": {
+    "rag_pipeline": "./retrieval_pipeline.py:get_compiled_graph"
+  },
+  "env": ".env"
+}
