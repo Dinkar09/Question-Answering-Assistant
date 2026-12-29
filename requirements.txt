@@ -1,0 +1,23 @@
+# ──────────────────────────────────────────────────────────────────────────
+# Fluent Python QA Chatbot — Python dependencies
+# Install with: pip install -r requirements.txt
+# ──────────────────────────────────────────────────────────────────────────
+
+# UI
+streamlit>=1.38
+
+# Orchestration (RAG graph)
+langgraph>=0.2
+langchain-core>=0.3
+langchain-google-genai>=2.0
+
+# Vector store + embeddings + reranking
+chromadb>=0.4
+sentence-transformers>=2.7
+
+# PDF ingestion (chunking.py)
+pymupdf>=1.23
+tqdm>=4.66
+
+# Config
+python-dotenv>=1.0
